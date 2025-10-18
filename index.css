@@ -1,0 +1,53 @@
+@font-face{
+    font-family: timer;
+    src: url(CursedTimerUlil-Aznm.ttf);
+    font-weight: 800;
+}
+
+body {
+    margin: 0;
+    background-color: #0369A1;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.container, .score, .buttons {
+    display: flex;
+    justify-content: space-around;
+}
+
+h3{
+    margin: 30px 0 5px 0 ;
+}
+
+.score{
+    margin: 0 0 10px 0;
+    font-family: timer;
+    font-weight: 100;
+}
+
+h1{
+    margin: 10px 0 0 0;
+    color: #F9FAFB;
+    font-size: 400%;
+}
+
+.points{
+    background-color: #00243A;
+    padding: 0 25px;
+}
+
+button{
+    font-family: timer;
+    background-color: #0369A1;
+    color: inherit;
+    border: 1px solid wheat;
+    border-radius: 4px;
+    padding: 3px 5px;
+    
+}
+
+button:hover{
+    cursor: pointer;
+}
